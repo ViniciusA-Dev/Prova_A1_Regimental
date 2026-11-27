@@ -97,7 +97,11 @@ Como o projeto é modularizado em múltiplos arquivos, siga os passos abaixo par
 5. Certifique-se de que as três abas (`main.c`, `calculos.h` e `calculos.c`) estão abertas no projeto e clique em **Run** (ou pressione **F9**) para compilar e executar.
 
 ---
-
+# O que cada pasta faz?
+ > `main.c` - Responsavel por ter pele menu ele que destina o que cada função deve fazer pelo entrada do usuário.
+ > `calculo.h` - Fica a estrutura das funções e o seus tipos característicos, mas sem os cálculos das funções, e como um deifinição pra pras pastas intenderem a ligação das funções.   
+ > `calculos.c` - Aqui e onde fica todos os cálculos das funções e responsável por toda a logica das e script das funções.  
+---
 ## Exemplo de Utilização
 
 ```text
