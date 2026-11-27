@@ -15,7 +15,7 @@ O repositório está organizado de forma modular, separando a documentação pri
 |      ├── main.c
 |      ├── calculos.c
 |      └── calculos.h
-├── README.txt
+└── README.txt
 ```
 
 ---
